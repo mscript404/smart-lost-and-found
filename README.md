@@ -2,7 +2,7 @@
 
 A JavaFX desktop app for reporting lost items, logging found items and returning them to their verified owner.
 
-Built by Mathilda Stephan and Lynn El Hajj Omar for the Object Oriented Programming 2 course at Antonine University (December 2026).
+Built by Mathilda Stephan and Lynn El Hajj Omar for the Object Oriented Programming 2 course (December 2026).
 
 ## Features
 
