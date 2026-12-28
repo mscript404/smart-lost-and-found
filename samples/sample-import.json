@@ -1,0 +1,20 @@
+{
+  "app": "smart-lost-and-found",
+  "version": 1,
+  "reports": [
+    { "reportType": "LOST", "title": "Silver wristwatch", "category": "Small and Portable Items",
+      "color": "Silver", "brand": "Casio", "locationDescription": "Gym lobby", "eventDate": "2026-11-27" },
+    { "reportType": "FOUND", "title": "Blue notebook", "category": "Documents",
+      "color": "Blue", "locationDescription": "Library desk", "eventDate": "2026-11-26" },
+    { "reportType": "LOST", "title": "silver wristwatch", "category": "Small and Portable Items",
+      "eventDate": "2026-11-27" },
+    { "reportType": "LOST", "title": "Wooden chair", "category": "Furniture", "eventDate": "2026-11-20" },
+    { "reportType": "LOST", "title": "Red scarf", "category": "Clothes", "eventDate": "yesterday" },
+    { "reportType": "LOST", "category": "Clothes", "eventDate": "2026-11-20" },
+    { "reportType": "LOST", "title": "Black umbrella", "category": "Small and Portable Items",
+      "eventDate": "2027-05-01" },
+    { "reportType": "FOUND", "title": "Grey hoodie", "category": "Clothes", "eventDate": "2026-11-25" },
+    { "reportType": "LOST", "title": "Passport holder", "category": "Documents",
+      "description": "Passport number 123456789012 inside", "eventDate": "2026-11-24" }
+  ]
+}
